@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+plotly
+openpyxl
+reportlab
+supabase==2.25.1
+kaleido
